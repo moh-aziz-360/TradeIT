@@ -1,0 +1,175 @@
+﻿.seller-tips-page { min-height: 100vh; color: var(--text-strong); font-family: var(--sans); }
+
+.seller-tips-hero {
+  position: relative;
+  padding: 74px 0 56px;
+  background: linear-gradient(170deg, var(--surface-panel) 0%, var(--surface-bg-alt) 100%);
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.seller-tips-hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--brand) 0%, var(--accent) 100%);
+}
+
+.seller-tips-hero-inner { display: grid; grid-template-columns: 1.15fr .85fr; gap: 34px; align-items: center; }
+.seller-tips-copy { display: flex; flex-direction: column; gap: 16px; }
+
+.seller-tips-kicker {
+  display: inline-flex;
+  width: fit-content;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--brand-soft);
+  background: var(--brand-tint);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 6px 12px;
+}
+
+.seller-tips-kicker.alt {
+  color: var(--accent-soft);
+  background: var(--accent-tint);
+  border-color: rgba(245,158,11,.34);
+}
+
+.seller-tips-copy h1 {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4vw, 3.3rem);
+  line-height: 1.08;
+  color: var(--text-strong);
+}
+
+.seller-tips-copy p { color: var(--text-muted); max-width: 500px; line-height: 1.72; }
+.seller-tips-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.seller-tips-highlight-card {
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-soft);
+  background: linear-gradient(180deg, var(--surface-panel) 0%, var(--surface-panel-alt) 100%);
+  box-shadow: var(--shadow-md);
+  padding: 30px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.seller-tips-highlight-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand);
+  background: var(--brand-tint);
+}
+
+.seller-tips-highlight-card strong { font-family: var(--serif); font-size: 1.3rem; color: var(--text-strong); }
+.seller-tips-highlight-card p { color: var(--text-muted); }
+
+.seller-tips-mini-stats { display: flex; flex-wrap: wrap; gap: 8px; }
+.seller-tips-mini-stats span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  border: 1px solid var(--border-soft);
+  background: var(--surface-elevated);
+  color: var(--text-muted);
+  padding: 7px 10px;
+  font-size: 12px;
+}
+
+.seller-tips-mini-stats svg { color: var(--brand); }
+
+.seller-tips-grid-section { padding: 64px 0; }
+.seller-tips-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+
+.seller-tip-card {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-soft);
+  border-left: 3px solid var(--brand);
+  background: linear-gradient(180deg, var(--surface-panel) 0%, var(--surface-panel-alt) 100%);
+  box-shadow: var(--shadow-sm);
+  padding: 22px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.seller-tip-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand);
+  background: var(--brand-tint);
+}
+
+.seller-tip-card h2 { font-family: var(--serif); font-size: 1.05rem; color: var(--text-strong); }
+.seller-tip-card p { color: var(--text-muted); font-size: 13px; }
+
+.seller-tips-checklist-section {
+  border-top: 1px solid var(--border-soft);
+  border-bottom: 1px solid var(--border-soft);
+  background: color-mix(in srgb, var(--surface-panel) 78%, transparent);
+  padding: 64px 0;
+}
+
+.seller-tips-checklist-card {
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-soft);
+  background: linear-gradient(145deg, var(--surface-panel) 0%, var(--surface-panel-alt) 100%);
+  box-shadow: var(--shadow-md);
+  padding: 42px 34px;
+}
+
+.seller-tips-checklist-card h2 { font-family: var(--serif); color: var(--text-strong); margin: 10px 0 16px; }
+.seller-tips-checklist { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.seller-tips-checklist p {
+  margin: 0;
+  border-radius: 12px;
+  border: 1px solid var(--border-soft);
+  background: var(--surface-elevated);
+  padding: 12px 14px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.seller-tips-cta-section { padding: 64px 0; }
+.seller-tips-cta-card {
+  max-width: 720px;
+  margin: 0 auto;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-soft);
+  background: linear-gradient(150deg, var(--surface-panel) 0%, var(--surface-panel-alt) 100%);
+  box-shadow: var(--shadow-lg);
+  padding: 48px 34px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.seller-tips-cta-card h2 { font-family: var(--serif); color: var(--text-strong); line-height: 1.1; }
+.seller-tips-cta-card p { color: var(--text-muted); max-width: 500px; margin: 0 auto; }
+
+@media (max-width: 980px) {
+  .seller-tips-hero-inner { grid-template-columns: 1fr; }
+  .seller-tips-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .seller-tips-grid,
+  .seller-tips-checklist { grid-template-columns: 1fr; }
+  .seller-tips-checklist-card,
+  .seller-tips-cta-card { padding: 30px 20px; }
+}
